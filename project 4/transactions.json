@@ -1,0 +1,295 @@
+{
+    "income": 10000.0,
+    "expenses": [
+        {
+            "amount": 5,
+            "category": "food",
+            "description": "lunchk"
+        },
+        {
+            "amount": 6,
+            "category": "animal",
+            "description": "dog"
+        },
+        {
+            "amount": 7,
+            "category": "animal",
+            "description": "cat"
+        },
+        {
+            "amount": 8,
+            "category": "food",
+            "description": "kele"
+        },
+        {
+            "amount": 9,
+            "category": "game",
+            "description": "gta"
+        },
+        {
+            "amount": 10,
+            "category": "game",
+            "description": "mincraft"
+        },
+        {
+            "amount": 100,
+            "category": "game",
+            "description": "gta"
+        },
+        {
+            "amount": 200,
+            "category": "food",
+            "description": "kela"
+        },
+        {
+            "amount": 300,
+            "category": "game",
+            "description": "min"
+        },
+        {
+            "amount": 400,
+            "category": "game",
+            "description": "gta"
+        },
+        {
+            "amount": 500,
+            "category": "cotha",
+            "description": "600"
+        },
+        {
+            "amount": 700,
+            "category": "game",
+            "description": "him"
+        },
+        {
+            "amount": 0,
+            "category": "h",
+            "description": "j"
+        },
+        {
+            "amount": 0,
+            "category": "h",
+            "description": "j"
+        },
+        {
+            "amount": 0,
+            "category": "h",
+            "description": "j"
+        },
+        {
+            "amount": 0,
+            "category": "h",
+            "description": "j"
+        },
+        {
+            "amount": 0,
+            "category": "h",
+            "description": "j"
+        },
+        {
+            "amount": 0,
+            "category": "h",
+            "description": "j"
+        },
+        {
+            "amount": 500,
+            "category": "studay",
+            "description": "math book",
+            "expense_id": "f3ad7480"
+        },
+        {
+            "amount": 500,
+            "category": "studay",
+            "description": "math book",
+            "expense_id": "f3ad7480"
+        },
+        {
+            "amount": 100,
+            "category": "game",
+            "description": "coc",
+            "expense_id": "c0e5eef2"
+        },
+        {
+            "amount": 100,
+            "category": "game",
+            "description": "coc",
+            "expense_id": "c0e5eef2"
+        },
+        {
+            "amount": 1,
+            "category": "h",
+            "description": "j",
+            "expense_id": "3046202d"
+        },
+        {
+            "amount": 1,
+            "category": "h",
+            "description": "j",
+            "expense_id": "3046202d"
+        },
+        {
+            "amount": 1,
+            "category": "food",
+            "description": "mego",
+            "expense_id": "3d191a9c"
+        },
+        {
+            "amount": 1,
+            "category": "food",
+            "description": "mego",
+            "expense_id": "3d191a9c"
+        },
+        {
+            "amount": 2,
+            "category": "g",
+            "description": "l",
+            "expense_id": "fa3b56a2"
+        },
+        {
+            "amount": 2,
+            "category": "g",
+            "description": "l",
+            "expense_id": "fa3b56a2"
+        },
+        {
+            "amount": 3,
+            "category": "g",
+            "description": "l",
+            "expense_id": "8551aec6"
+        },
+        {
+            "amount": 3,
+            "category": "g",
+            "description": "l",
+            "expense_id": "8551aec6"
+        },
+        {
+            "amount": 3,
+            "category": "g",
+            "description": "l",
+            "expense_id": "6a9d0a79"
+        },
+        {
+            "amount": 3,
+            "category": "g",
+            "description": "l",
+            "expense_id": "6a9d0a79"
+        },
+        {
+            "amount": 6,
+            "category": "h",
+            "description": "j",
+            "expense_id": "7534e286"
+        },
+        {
+            "amount": 6,
+            "category": "h",
+            "description": "j",
+            "expense_id": "7534e286"
+        },
+        {
+            "amount": 33,
+            "category": "h",
+            "description": "j",
+            "expense_id": "1d4bb980",
+            "descrption": "l"
+        },
+        {
+            "amount": 55,
+            "category": "food",
+            "description": "lunchl",
+            "expense_id": "ee617584",
+            "descrption": "lunch"
+        },
+        {
+            "amount": 9,
+            "category": "h",
+            "description": "l",
+            "expense_id": "ecb1bc6b"
+        },
+        {
+            "amount": 0,
+            "category": "h",
+            "description": "j",
+            "expense_id": "9cea1251"
+        },
+        {
+            "amount": 1,
+            "category": "h",
+            "description": "j",
+            "expense_id": "9491e60f",
+            "data": "2026-30-12/15/26",
+            "descrption": "j"
+        },
+        {
+            "amount": 0,
+            "category": "h",
+            "description": "j",
+            "expense_id": "6fc14d8b",
+            "date": "2026-46-12/15/26"
+        },
+        {
+            "amount": 0,
+            "category": "h",
+            "description": "j",
+            "expense_id": "dd13b4d3",
+            "date": "2026-47-12/15/26"
+        },
+        {
+            "amount": 0,
+            "category": "h",
+            "description": "j",
+            "expense_id": "f95b5037",
+            "date": "2026-58-12/15/26"
+        },
+        {
+            "amount": 0,
+            "category": "h",
+            "description": "j",
+            "expense_id": "fda2b773",
+            "date": "2026-12-15"
+        },
+        {
+            "amount": 0,
+            "category": "h",
+            "description": "j",
+            "expense_id": "a8e8dd77",
+            "date": "2026-12-15"
+        },
+        {
+            "amount": 0,
+            "category": "h",
+            "description": "j",
+            "expense_id": "5dc22f73",
+            "date": "2026-12-15"
+        },
+        {
+            "amount": 0,
+            "category": "h",
+            "description": "j",
+            "expense_id": "2afb82e7",
+            "date": "2026-12-15"
+        },
+        {
+            "amount": 0,
+            "category": "h",
+            "description": "j",
+            "expense_id": "868f96e7",
+            "date": "2026-12-15"
+        },
+        {
+            "amount": 0,
+            "category": "h",
+            "description": "j",
+            "expense_id": "1283a69a",
+            "date": "2026-12-15"
+        },
+        {
+            "amount": 20,
+            "category": "play",
+            "description": "footbaal",
+            "expense_id": "91a7d9c2",
+            "date": "2026-12-15"
+        }
+    ]
+}
